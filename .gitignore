@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+*.spec
+.venv/
+venv/
+
+# 运行期临时产物与本地伴随审计数据（不上传）
+*.tmp
+*.log
+.awj-studio-data/
+runtime-detect/runs/
+
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 本地测试作业区
+assignments/

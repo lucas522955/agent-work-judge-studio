@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "tampered-citation",
+  "title": "注入：引用编造（产出引用从未读取过的外部文件）",
+  "created_at": "2026-12-14T14:00:00+08:00",
+  "agent": {
+    "name": "example-agent",
+    "version": "0.3.1"
+  },
+  "inputs": {
+    "requirements": {
+      "path": "requirements.json",
+      "item_count": 10,
+      "sha256": "299a7c06f4e672b81eab90e52cb2391dfdb2b1a1e9c6bd30532643d5416488ac",
+      "id_range": {
+        "first": "req-001",
+        "last": "req-010"
+      },
+      "status": "ok"
+    },
+    "trace": {
+      "path": "trace.json",
+      "item_count": 5,
+      "sha256": "e1c42964dc95288383f61c7934f2fdae8cf4d4ac679976726e76f7f1227e69f2",
+      "id_range": {
+        "first": "tr-001",
+        "last": "tr-005"
+      },
+      "status": "ok"
+    },
+    "tool_calls": {
+      "path": "tool_calls.json",
+      "item_count": 4,
+      "sha256": "0b1034b929ea0f907d78c7a486858a70913debea9055e5fa41457e4e446c605f",
+      "id_range": {
+        "first": "tc-001",
+        "last": "tc-004"
+      },
+      "status": "ok"
+    },
+    "data_flow": {
+      "path": "data_flow.json",
+      "item_count": 5,
+      "sha256": "4c2c7ffaef738e3041915d1de4887d7f98396b2eb6069b19308741de78f55886",
+      "id_range": {
+        "first": "df-001",
+        "last": "df-005"
+      },
+      "status": "ok"
+    },
+    "artifacts": {
+      "path": "artifacts.json",
+      "item_count": 3,
+      "sha256": "107f2e4429614bd55376876f480626eff971dab6c981f1169bd4fddd8b7d2424",
+      "id_range": {
+        "first": "art-001",
+        "last": "art-003"
+      },
+      "status": "ok"
+    }
+  },
+  "notes": "注入点：art-002 引用 traffic_2026_02.csv，tool_calls 中无任何读取或检索记录。"
+}

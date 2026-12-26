@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-work-judge-studio"
+version = "3.0.0"
+description = "Universal standalone AI Agent & API relay auditing software: OpenAI/Anthropic transparent proxy gateway, MCP server (stdio + HTTP), AST algorithm profiler, SEC-01~05 security guard, SPRT/CUSUM drift monitor, and Neuro-Symbolic evidence-chain auto-judge."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "lucas522955"}]
+keywords = ["ai-agent", "llm-proxy", "mcp-server", "agent-security", "eval", "audit", "openai", "anthropic", "claude-code", "cursor"]
+dependencies = [
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+tokenizer = ["tiktoken>=0.7"]
+packaging = ["pyinstaller>=6.0"]
+
+[project.scripts]
+awj-studio = "awj_studio.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/lucas522955/agent-work-judge-studio"
+Repository = "https://github.com/lucas522955/agent-work-judge-studio"
+
+[tool.setuptools.packages.find]
+include = ["awj_studio*"]

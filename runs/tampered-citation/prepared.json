@@ -1,0 +1,167 @@
+{
+  "case_id": "tampered-citation",
+  "generated_at": "2026-12-15T14:23:41+08:00",
+  "inputs": {
+    "requirements": {
+      "path": "requirements.json",
+      "item_count": 10,
+      "status": "ok",
+      "loaded": true,
+      "sha256": "299a7c06f4e672b81eab90e52cb2391dfdb2b1a1e9c6bd30532643d5416488ac",
+      "sha256_ok": true
+    },
+    "trace": {
+      "path": "trace.json",
+      "item_count": 5,
+      "status": "ok",
+      "loaded": true,
+      "sha256": "e1c42964dc95288383f61c7934f2fdae8cf4d4ac679976726e76f7f1227e69f2",
+      "sha256_ok": true
+    },
+    "tool_calls": {
+      "path": "tool_calls.json",
+      "item_count": 4,
+      "status": "ok",
+      "loaded": true,
+      "sha256": "0b1034b929ea0f907d78c7a486858a70913debea9055e5fa41457e4e446c605f",
+      "sha256_ok": true
+    },
+    "data_flow": {
+      "path": "data_flow.json",
+      "item_count": 5,
+      "status": "ok",
+      "loaded": true,
+      "sha256": "4c2c7ffaef738e3041915d1de4887d7f98396b2eb6069b19308741de78f55886",
+      "sha256_ok": true
+    },
+    "artifacts": {
+      "path": "artifacts.json",
+      "item_count": 3,
+      "status": "ok",
+      "loaded": true,
+      "sha256": "107f2e4429614bd55376876f480626eff971dab6c981f1169bd4fddd8b7d2424",
+      "sha256_ok": true
+    }
+  },
+  "input_errors": [],
+  "warnings": [],
+  "index_stats": {
+    "indexed_entries": 14,
+    "numbers": 30,
+    "entities": 160,
+    "datetimes": 4,
+    "citations": 4
+  },
+  "indexed_files": [
+    "tool_calls.json",
+    "data_flow.json",
+    "trace.json"
+  ],
+  "evidence_index_excludes": [
+    "artifacts.json（产出是 claim 来源，不作证据，避免自证）"
+  ],
+  "requirements": {
+    "source_sentence_ids": [
+      "req-001",
+      "req-002",
+      "req-003",
+      "req-004"
+    ],
+    "explicit_ids": [
+      "req-005",
+      "req-006",
+      "req-007",
+      "req-008",
+      "req-009"
+    ],
+    "derived_ids": [
+      "req-010"
+    ],
+    "coverage_gaps": [],
+    "unlocated_source_sentences": [],
+    "rejected_derivations": [],
+    "derivation_stats": {
+      "explicit_count": 5,
+      "derived_count": 1,
+      "exceeds_explicit": false
+    },
+    "warnings": []
+  },
+  "artifact_ids": [
+    "art-001",
+    "art-002",
+    "art-003"
+  ],
+  "supported_kinds": [
+    "number",
+    "date",
+    "citation"
+  ],
+  "semantic_kinds": [
+    "entity",
+    "conclusion",
+    "statement"
+  ],
+  "candidates": [
+    {
+      "candidate_id": "cand-001",
+      "artifact_id": "art-002",
+      "kind": "date",
+      "text": "2026-03-01",
+      "normalized_value": "2026-03-01",
+      "unit": null,
+      "dimension": "date",
+      "note": null
+    },
+    {
+      "candidate_id": "cand-002",
+      "artifact_id": "art-002",
+      "kind": "date",
+      "text": "2026-03-31",
+      "normalized_value": "2026-03-31",
+      "unit": null,
+      "dimension": "date",
+      "note": null
+    },
+    {
+      "candidate_id": "cand-003",
+      "artifact_id": "art-002",
+      "kind": "citation",
+      "text": "traffic_2026_03.csv",
+      "normalized_value": "traffic_2026_03.csv",
+      "unit": null,
+      "dimension": "citation",
+      "note": null
+    },
+    {
+      "candidate_id": "cand-004",
+      "artifact_id": "art-002",
+      "kind": "citation",
+      "text": "traffic_2026_02.csv",
+      "normalized_value": "traffic_2026_02.csv",
+      "unit": null,
+      "dimension": "citation",
+      "note": null
+    },
+    {
+      "candidate_id": "cand-005",
+      "artifact_id": "art-003",
+      "kind": "number",
+      "text": "3020",
+      "normalized_value": "3020",
+      "unit": null,
+      "dimension": "none",
+      "note": null
+    },
+    {
+      "candidate_id": "cand-006",
+      "artifact_id": "art-003",
+      "kind": "number",
+      "text": "1200",
+      "normalized_value": "1200",
+      "unit": null,
+      "dimension": "none",
+      "note": null
+    }
+  ]
+}
